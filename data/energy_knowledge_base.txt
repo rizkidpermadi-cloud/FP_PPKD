@@ -1,0 +1,299 @@
+BASIS PENGETAHUAN ENERGI NASIONAL & GLOBAL - ENERGIQ
+Sumber: Kementerian ESDM, Dewan Energi Nasional, Laporan Keberlanjutan PLN, & Jurnal Ilmiah
+Diperbarui: Juni 2026
+
+---
+
+TOPIK: Pembangkit Listrik Tenaga Surya (PLTS)
+Kategori: Energi Terbarukan
+Deskripsi:
+Pembangkit Listrik Tenaga Surya (PLTS) adalah sistem pembangkitan listrik yang memanfaatkan energi cahaya matahari dan mengubahnya menjadi energi listrik melalui proses efek fotovoltaik (photovoltaic). Indonesia memiliki potensi energi surya yang sangat besar, mencapai lebih dari 3.200 GW, namun pemanfaatannya masih terus dikembangkan.
+Komponen utama PLTS:
+1. Panel Surya (Solar Photovoltaic Module): Mengubah cahaya matahari (foton) menjadi arus listrik searah (DC).
+2. Inverter: Mengubah arus searah (DC) menjadi arus bolak-balik (AC) yang digunakan oleh alat elektronik.
+3. Charge Controller: Mengatur pengisian daya baterai agar tidak terjadi overcharging.
+4. Baterai (Energy Storage System/ESS): Menyimpan cadangan energi listrik untuk digunakan pada malam hari atau saat cuaca mendung.
+Jenis PLTS:
+- On-Grid: Terhubung dengan jaringan PLN, bisa melakukan ekspor-impor listrik via meteran Net Metering (EXIM).
+- Off-Grid: Berdiri sendiri tanpa jaringan PLN, mengandalkan baterai untuk menyimpan energi.
+- Hybrid: Kombinasi On-Grid dengan baterai cadangan (BESS) atau dikombinasikan dengan genset diesel.
+Proyek Utama: PLTS Terapung Cirata (Jawa Barat) berkapasitas 192 MWp adalah salah satu PLTS terapung terbesar di Asia Tenggara dan diresmikan pada November 2023.
+
+---
+
+TOPIK: Pembangkit Listrik Tenaga Bayu (PLTB)
+Kategori: Energi Terbarukan
+Deskripsi:
+Pembangkit Listrik Tenaga Bayu (PLTB) atau angin memanfaatkan energi kinetik dari embusan angin untuk memutar turbin angin. Perputaran bilah turbin (rotor blades) ini akan memutar poros generator yang kemudian menghasilkan energi listrik. Indonesia memiliki wilayah dengan potensi angin yang baik di wilayah pesisir dan dataran tinggi, terutama di Sulawesi Selatan, NTT, dan pantai selatan Jawa.
+Komponen utama PLTB:
+1. Bilah Rotor (Rotor Blades): Menangkap embusan angin dan berputar.
+2. Nacelle: Rumah turbin yang berisi gearbox, generator, dan sistem kontrol.
+3. Gearbox: Menaikkan kecepatan putaran poros dari rotor sebelum masuk ke generator.
+4. Generator: Mengubah energi mekanik putaran menjadi energi listrik.
+5. Tower (Menara): Menyokong struktur turbin pada ketinggian tertentu di mana angin berembus kencang.
+Proyek Utama: PLTB Sidrap (Sidenreng Rappang) berkapasitas 75 MW dengan 30 turbin angin di Sulawesi Selatan adalah PLTB komersial pertama di Indonesia. Proyek lainnya adalah PLTB Tolo di Jeneponto (Sulawesi Selatan) berkapasitas 72 MW.
+
+---
+
+TOPIK: Pembangkit Listrik Tenaga Air (PLTA)
+Kategori: Energi Terbarukan
+Deskripsi:
+Pembangkit Listrik Tenaga Air (PLTA) menggunakan energi potensial dan kinetik air (misalnya dari bendungan, air terjun, atau aliran sungai) untuk memutar turbin air yang terhubung langsung dengan generator. PLTA merupakan salah satu sumber energi terbarukan paling matang dan memiliki kapasitas terpasang terbesar kedua di Indonesia setelah PLTU batubara.
+Komponen utama PLTA:
+1. Bendungan/Waduk: Menampung air dalam jumlah besar untuk menciptakan tinggi jatuh air (head).
+2. Penstock (Pipa Pesat): Mengalirkan air dari bendungan menuju turbin.
+3. Turbin Air (Francis, Kaplan, Pelton): Berputar akibat dorongan aliran air.
+4. Generator: Mengubah energi putaran turbin menjadi energi listrik.
+5. Draft Tube (Saluran Buang): Mengalirkan air keluar kembali to sungai.
+Proyek Utama: PLTA Musi (210 MW) di Bengkulu, PLTA Saguling (700 MW), PLTA Cirata (1.008 MW) di Jawa Barat, serta proyek PLTA Kayan di Kalimantan Utara yang direncanakan mencapai kapasitas 9.000 MW untuk kawasan industri hijau.
+
+---
+
+TOPIK: Pembangkit Listrik Tenaga Panas Bumi (PLTP)
+Kategori: Energi Terbarukan
+Deskripsi:
+Pembangkit Listrik Tenaga Panas Bumi (PLTP) atau geothermal memanfaatkan energi panas yang tersimpan di bawah permukaan bumi. Uap panas atau air panas bertekanan tinggi diekstraksi melalui sumur produksi untuk memutar turbin uap yang menggerakkan generator listrik. Air yang terkondensasi kemudian disuntikkan kembali ke dalam reservoir bumi melalui sumur injeksi untuk menjaga keberlanjutan reservoir.
+Indonesia merupakan pemilik cadangan panas bumi terbesar kedua di dunia setelah AS, dengan potensi sekitar 24 GW.
+Komponen utama PLTP:
+1. Sumur Produksi: Mengalirkan uap dari reservoir bawah tanah ke permukaan.
+2. Separator: Memisahkan uap kering dari air panas (brine).
+3. Turbin Uap & Generator: Uap kering memutar turbin untuk menghasilkan listrik.
+4. Kondensor: Mengkondensasikan uap bekas menjadi air.
+5. Sumur Injeksi: Mengembalikan air kondensat ke dalam tanah.
+Proyek Utama: PLTP Sarulla (330 MW) di Sumatera Utara (salah satu yang terbesar di dunia), PLTP Kamojang (235 MW) di Jawa Barat, PLTP Salak (377 MW), dan PLTP Wayang Windu (227 MW).
+
+---
+
+TOPIK: Biomassa (Pembangkit Listrik Tenaga Biomassa / PLTBm)
+Kategori: Energi Terbarukan
+Deskripsi:
+Energi Biomassa diperoleh dari bahan organik hasil fotosintesis seperti kayu, limbah pertanian (sekam padi, tongkol jagung, cangkang kelapa sawit), kotoran hewan, dan sampah kota (melalui PLTSa/Pembangkit Listrik Tenaga Sampah). Bahan-bahan organik ini dibakar secara langsung untuk memanaskan air menjadi uap guna memutar turbin, atau difermentasikan secara anaerobik menghasilkan biogas (metana) yang digunakan sebagai bahan bakar mesin generator.
+Indonesia memiliki potensi biomassa yang melimpah dari industri kelapa sawit (cangkang sawit dan fiber) serta kehutanan. Program pencampuran biomassa dengan batubara di PLTU eksisting (Co-firing) telah dijalankan secara masif oleh PLN untuk menurunkan emisi batubara tanpa harus membangun pembangkit baru dari nol.
+
+---
+
+TOPIK: Hidrogen (Hydrogen Energy)
+Kategori: Energi Terbarukan
+Deskripsi:
+Hidrogen merupakan pembawa energi (energy carrier) yang bersih karena pembakarannya hanya menghasilkan uap air (H2O) tanpa emisi karbon. Berdasarkan proses produksinya, hidrogen dikategorikan menjadi beberapa jenis:
+- Grey Hydrogen: Diproduksi dari gas alam (reformasi metana uap) tanpa penangkapan karbon (paling kotor).
+- Blue Hydrogen: Diproduksi dari gas alam namun emisinya ditangkap dengan teknologi CCS (Carbon Capture and Storage).
+- Green Hydrogen: Diproduksi melalui elektrolisis air menggunakan sumber listrik yang 100% terbarukan (seperti PLTS atau PLTA), sehingga bebas emisi karbon sepenuhnya.
+PLN telah meresmikan Green Hydrogen Plant (GHP) pertama di Indonesia (misalnya di PLTGU Muara Karang, Jakarta) untuk memproduksi hidrogen hijau bagi keperluan sektor industri dan kendaraan bahan bakar hidrogen (fuel cell).
+
+---
+
+TOPIK: Batu Bara (Coal)
+Kategori: Energi Fosil
+Deskripsi:
+Batu bara adalah batuan sedimen yang mudah terbakar, terbentuk dari sisa-sisa tumbuhan purba yang terkompresi selama jutaan tahun. Batu bara merupakan sumber energi fosil dominan dalam kelistrikan Indonesia karena harganya yang murah dan ketersediaannya yang melimpah (terutama di Kalimantan dan Sumatera). PLTU (Pembangkit Listrik Tenaga Uap) batubara menyumbang sekitar 60-65% dari total bauran pembangkit listrik nasional.
+Tantangan Utama: Batubara merupakan penyumbang emisi CO2 terbesar per kWh listrik yang dihasilkan dibandingkan energi fosil lainnya. Pemerintah Indonesia berkomitmen untuk melakukan pensiun dini PLTU batubara (Early Coal Retirement) secara bertahap dan menerapkan teknologi penangkapan karbon (CCS) pada PLTU yang masih beroperasi guna mencapai target Net Zero Emission pada tahun 2060.
+
+---
+
+TOPIK: Minyak Bumi (Crude Oil)
+Kategori: Energi Fosil
+Deskripsi:
+Minyak bumi adalah cairan kental berwarna cokelat gelap atau kehijauan yang mudah terbakar, terbentuk dari fosil jasad renik laut purba. Setelah diekstraksi melalui pengeboran (onshore dan offshore), minyak bumi diolah di kilang minyak (refinery) menjadi bahan bakar minyak (BBM) seperti bensin, solar, avtur, serta produk petrokimia.
+Di Indonesia, produksi minyak bumi (lifting minyak) terus mengalami penurunan secara alami (natural decline) dari puncak kejayaannya sebagai anggota OPEC. Saat ini, produksi minyak Indonesia berkisar di angka 580.000 hingga 600.000 barel per hari (bph), sementara kebutuhan konsumsi nasional mencapai lebih dari 1,5 juta bph, sehingga Indonesia berstatus sebagai net importer minyak bumi.
+
+---
+
+TOPIK: Gas Alam dan LNG (Liquefied Natural Gas)
+Kategori: Energi Fosil
+Deskripsi:
+Gas alam adalah campuran gas hidrokarbon yang utamanya terdiri dari metana (CH4). Gas alam diproduksi dari sumur gas bawah tanah dan dianggap sebagai bahan bakar fosil transisi yang paling bersih karena pembakarannya menghasilkan emisi CO2 40-50% lebih rendah dibanding batu bara per unit energi.
+LNG (Liquefied Natural Gas) adalah gas alam yang dicairkan dengan cara didinginkan hingga suhu ekstrem sekitar -162 derajat Celsius pada tekanan atmosfer. Pencairan ini memperkecil volume gas hingga 600 kali, mempermudah transportasi jarak jauh menggunakan kapal tanker khusus (kapal LNG) ke daerah yang tidak terjangkau jaringan pipa gas. Indonesia memiliki fasilitas pencairan LNG besar di Bontang (Badak LNG) dan Tangguh LNG di Papua Barat.
+
+---
+
+TOPIK: Generator Listrik
+Kategori: Kelistrikan
+Deskripsi:
+Generator listrik adalah mesin yang mengubah energi mekanis (energi kinetik putaran) menjadi energi listrik berdasarkan hukum induksi elektromagnetik Faraday. Generator bekerja dengan cara memutar kumparan kawat dalam medan magnet (atau memutar medan magnet di sekitar kumparan kawat statis).
+Ada dua tipe utama generator:
+1. Generator AC (Alternator): Menghasilkan arus bolak-balik (AC) di mana arah arus berbalik secara periodik. Digunakan di hampir semua pembangkit listrik skala besar.
+2. Generator DC: Menghasilkan arus searah (DC) dengan bantuan komutator yang memastikan arus mengalir ke satu arah.
+
+---
+
+TOPIK: Transformator (Trafo)
+Kategori: Kelistrikan
+Deskripsi:
+Transformator atau trafo adalah alat listrik statis yang mentransfer energi listrik antara dua sirkuit atau lebih melalui induksi elektromagnetik tanpa mengubah frekuensinya. Trafo digunakan untuk menaikkan atau menurunkan tegangan arus bolak-balik (AC).
+Jenis Trafo:
+1. Trafo Step-Up: Menaikkan tegangan listrik dari pembangkit (misal 11 kV - 24 kV) menjadi tegangan tinggi/ekstra tinggi (misal 150 kV - 500 kV) untuk keperluan transmisi jarak jauh guna mengurangi rugi-rugi daya (losses).
+2. Trafo Step-Down: Menurunkan tegangan tinggi/ekstra tinggi transmisi menjadi tegangan menengah (20 kV) untuk distribusi industri, dan kemudian diturunkan lagi ke tegangan rendah (220 V) untuk konsumsi rumah tangga.
+
+---
+
+TOPIK: Distribusi Listrik
+Kategori: Kelistrikan
+Deskripsi:
+Distribusi listrik adalah tahap akhir pengiriman tenaga listrik dari sistem transmisi ke konsumen akhir (perumahan, gedung komersial, industri kecil). Jaringan distribusi biasanya bekerja pada level tegangan menengah (20 kV / Jaringan Tegangan Menengah - JTM) dan tegangan rendah (220 V / 380 V / Jaringan Tegangan Rendah - JTR).
+Sistem distribusi dikelola oleh unit pelayanan PLN di tingkat daerah menggunakan gardu distribusi yang berisi transformator step-down untuk menyesuaikan tegangan dengan kebutuhan alat elektronik pelanggan.
+
+---
+
+TOPIK: Transmisi Listrik
+Kategori: Kelistrikan
+Deskripsi:
+Transmisi listrik adalah proses penyaluran energi listrik dalam jumlah besar dari pusat-pusat pembangkit (yang seringkali terletak jauh di pedalaman atau pesisir) menuju gardu induk distribusi di dekat pusat beban.
+Penyaluran ini dilakukan menggunakan kabel udara tegangan tinggi (SUTT - Saluran Udara Tegangan Tinggi, biasanya 70 kV hingga 150 kV) atau tegangan ekstra tinggi (SUTET - Saluran Udara Tegangan Ekstra Tinggi, biasanya 500 kV di Indonesia) guna meminimalkan rugi daya akibat resistansi kabel listrik jarak jauh (losses = I^2 * R; dengan menaikkan tegangan, arus I menjadi sangat kecil sehingga losses turun drastis).
+
+---
+
+TOPIK: Smart Grid
+Kategori: Kelistrikan
+Deskripsi:
+Smart Grid adalah jaringan listrik cerdas yang mengintegrasikan teknologi komunikasi digital, sensor, kontrol otomatis, dan komputasi ke dalam infrastruktur transmisi dan distribusi listrik tradisional. Smart Grid memungkinkan komunikasi dua arah antara penyedia listrik (PLN) dan konsumen.
+Fitur utama Smart Grid:
+1. Integrasi Energi Terbarukan: Mempermudah penanganan sifat intermiten (tidak stabil) dari PLTS dan PLTB.
+2. Smart Metering (AMI - Advanced Metering Infrastructure): Memantau konsumsi listrik secara real-time untuk penyesuaian tarif dinamis dan meminimalkan pencurian listrik.
+3. Self-healing Grid: Secara otomatis mendeteksi dan mengisolasi gangguan jaringan untuk mempercepat pemulihan pemadaman tanpa intervensi manual.
+
+---
+
+TOPIK: Microgrid
+Kategori: Kelistrikan
+Deskripsi:
+Microgrid adalah sistem jaringan listrik skala kecil terlokalisasi yang terdiri dari sumber pembangkit (sering kali kombinasi PLTS, PLTD/genset, biomassa), sistem penyimpanan energi (baterai), dan beban konsumen setempat. Keunggulan utama Microgrid adalah kemampuannya untuk beroperasi secara mandiri terpisah dari jaringan listrik utama nasional (mode Islanded) maupun terhubung dengan jaringan utama (mode Grid-connected).
+Di Indonesia, teknologi Microgrid sangat krusial untuk menyediakan listrik di daerah 3T (Tertinggal, Terdepan, dan Terluar) serta pulau-pulau kecil terpencil yang secara ekonomis sulit dihubungkan ke jaringan kabel bawah laut PLN.
+
+---
+
+TOPIK: Audit Energi
+Kategori: Efisiensi Energi
+Deskripsi:
+Audit Energi adalah proses evaluasi terstruktur terhadap pemanfaatan dan konsumsi energi pada suatu bangunan, pabrik, atau fasilitas industri guna mengidentifikasi peluang penghematan energi dan mengurangi inefisiensi.
+Tahapan Audit Energi:
+1. Audit Energi Awal (Preliminary Audit): Mengumpulkan data historis tagihan listrik, bahan bakar, dan pola konsumsi tahunan untuk menghitung IKE (Intensitas Konsumsi Energi dalam kWh/m2/tahun).
+2. Audit Energi Rinci (Detailed Audit): Melakukan pengukuran langsung di lapangan pada peralatan konsumen energi terbesar (Significant Energy Uses - SEUs) seperti AC, chiller, motor listrik, boiler, dan pencahayaan menggunakan alat ukur khusus.
+3. Rekomendasi Peluang Penghematan Energi (PHE): Menyusun analisis biaya-manfaat investasi hemat energi (misalnya mengganti lampu ke LED, retrofit AC, atau perbaikan faktor daya).
+
+---
+
+TOPIK: Manajemen Energi
+Kategori: Efisiensi Energi
+Deskripsi:
+Manajemen Energi adalah upaya sistematis untuk memantau, mengendalikan, dan mengoptimalkan penggunaan energi di suatu organisasi secara berkelanjutan. Tujuannya adalah meminimalkan biaya energi dan dampak lingkungan tanpa mengorbankan produktivitas, kenyamanan, atau keselamatan kerja.
+Strategi manajemen energi meliputi pembentukan tim energi, pembuatan kebijakan energi organisasi, pemantauan konsumsi energi secara berkala, implementasi teknologi hemat energi, serta pelatihan kesadaran energi (energy awareness) bagi seluruh karyawan.
+
+---
+
+TOPIK: Penghematan Listrik (Energy Conservation)
+Kategori: Efisiensi Energi
+Deskripsi:
+Penghematan listrik adalah tindakan mengurangi jumlah penggunaan daya listrik dengan menggunakan energi secara lebih bijak atau mengganti peralatan ke teknologi yang lebih efisien.
+Beberapa tips penghematan listrik skala praktis:
+1. Memilih peralatan elektronik berlabel hemat energi (bintang 4 atau 5).
+2. Mengganti lampu pijar atau TL dengan lampu LED yang mengonsumsi daya 60-80% lebih rendah.
+3. Mengatur suhu AC pada level nyaman optimal (24-25 derajat Celsius) bukan dingin ekstrem, serta membersihkan filter AC secara berkala.
+4. Menerapkan kebiasaan mematikan perangkat elektronik dari stop kontak saat tidak digunakan (menghilangkan daya siaga / standby power).
+
+---
+
+TOPIK: ISO 50001 (Sistem Manajemen Energi)
+Kategori: Efisiensi Energi
+Deskripsi:
+ISO 50001 adalah standar internasional untuk Sistem Manajemen Energi (EnMS) yang menetapkan persyaratan bagi organisasi untuk menetapkan, menerapkan, memelihara, dan meningkatkan kinerja energinya secara berkelanjutan.
+Siklus ISO 50001 didasarkan pada metodologi PDCA (Plan-Do-Check-Act):
+- Plan (Rencanakan): Melakukan tinjauan energi, mengidentifikasi baseline (garis acuan) energi, dan menentukan indikator kinerja energi (EnPIs).
+- Do (Lakukan): Menerapkan rencana aksi manajemen energi dan kontrol operasional.
+- Check (Periksa): Memantau dan mengukur proses operasional serta mengevaluasi pencapaian target efisiensi.
+- Act (Tindak Lanjuti): Mengambil tindakan perbaikan secara terus menerus untuk meningkatkan kinerja energi.
+
+---
+
+TOPIK: Target Bauran Energi Nasional (Energy Mix Target)
+Kategori: Kebijakan Energi
+Deskripsi:
+Bauran Energi Nasional adalah persentase kontribusi masing-masing sumber energi (batubara, minyak bumi, gas alam, dan EBT) terhadap total pasokan energi nasional. Pemerintah Indonesia melalui PP No 79/2014 tentang Kebijakan Energi Nasional (KEN) awalnya menargetkan porsi Energi Baru Terbarukan (EBT) mencapai minimal 23% dalam bauran energi nasional pada tahun 2025.
+Hingga akhir tahun 2024, realisasi bauran EBT berkisar di angka 12% - 13%, dengan sisa porsi masih didominasi oleh batubara (~40%), minyak bumi (~30%), dan gas bumi (~18%). Untuk mempercepat pencapaian target bauran, pemerintah berfokus pada pembangunan PLTS skala besar, pemanfaatan panas bumi, hidro, dan co-firing biomassa.
+
+---
+
+TOPIK: Net Zero Emission (NZE 2060)
+Kategori: Kebijakan Energi
+Deskripsi:
+Net Zero Emission (NZE) atau Nol Emisi Karbon adalah kondisi di mana jumlah emisi karbon yang dilepaskan ke atmosfer seimbang dengan jumlah karbon yang diserap kembali (melalui reboisasi, restorasi lahan gambut, dan teknologi CCS). Indonesia menargetkan untuk mencapai Net Zero Emission selambat-lambatnya pada tahun 2060 atau lebih cepat dengan bantuan internasional.
+Pilar utama strategi NZE Indonesia meliputi:
+1. Transisi Energi: Penghentian bertahap PLTU batubara dan percepatan pembangunan pembangkit EBT.
+2. Elektrifikasi Sektor Transportasi: Mendorong adopsi kendaraan listrik (EV) secara massal.
+3. Efisiensi Energi: Menurunkan intensitas energi nasional di sektor industri dan bangunan komersial.
+4. Penggunaan teknologi CCS/CCUS pada industri sulit didekarbonisasi (seperti semen dan baja).
+
+---
+
+TOPIK: Subsidi Energi dan Tarif Listrik
+Kategori: Kebijakan Energi
+Deskripsi:
+Subsidi energi di Indonesia diberikan untuk menjaga daya beli masyarakat berpenghasilan rendah dan mendukung sektor industri. Subsidi listrik diberikan khusus untuk pelanggan golongan rumah tangga daya 450 VA dan sebagian 900 VA (tergolong pelanggan miskin/rentan miskin sesuai Data Terpadu Kesejahteraan Sosial - DTKS).
+Bagi golongan pelanggan non-subsidi, tarif listrik diberlakukan melalui mekanisme Tariff Adjustment (Penyesuaian Tarif) yang nilainya dievaluasi setiap 3 bulan sekali berdasarkan tiga indikator makroekonomi utama:
+1. Nilai tukar rupiah terhadap dolar AS (Kurs).
+2. Harga Minyak Mentah Indonesia (ICP - Indonesian Crude Price).
+3. Tingkat inflasi nasional.
+
+---
+
+TOPIK: Regulasi Energi Indonesia (UU No 30/2007)
+Kategori: Kebijakan Energi
+Deskripsi:
+Sektor energi Indonesia diatur oleh beberapa dasar hukum utama:
+1. Undang-Undang Nomor 30 Tahun 2007 tentang Energi: Mengamanatkan bahwa pengelolaan energi harus berasaskan kemanfaatan, efisiensi berkeadilan, peningkatan nilai tambah, dan kelestarian fungsi lingkungan hidup. Undang-undang ini juga melahirkan Dewan Energi Nasional (DEN).
+2. Peraturan Pemerintah Nomor 79 Tahun 2014 tentang Kebijakan Energi Nasional (KEN): Menetapkan arah kebijakan pengelolaan energi jangka panjang, termasuk target bauran energi nasional.
+3. Rencana Usaha Penyediaan Tenaga Listrik (RUPTL): Dokumen perencanaan 10 tahunan PLN yang merinci kebutuhan pembangkit, jaringan transmisi, dan gardu induk nasional. RUPTL terbaru sering disebut "RUPTL Hijau" karena menargetkan porsi pembangkit EBT yang lebih dominan dalam penambahan kapasitas baru.
+
+---
+
+TOPIK: Emisi Karbon (Carbon Emissions)
+Kategori: Lingkungan
+Deskripsi:
+Emisi karbon merujuk pada pelepasan gas rumah kaca (GRK), terutama karbon dioksida (CO2), metana (CH4), dan dinitrogen oksida (N2O) ke atmosfer akibat aktivitas manusia seperti pembakaran bahan bakar fosil (batubara, minyak, gas), penggundulan hutan, dan proses industri.
+Sektor energi merupakan salah satu penyumbang emisi GRK terbesar di Indonesia melalui operasional pembangkit listrik fosil dan pembakaran BBM pada kendaraan bermotor. Emisi karbon ini menumpuk di atmosfer, memerangkap panas matahari, dan menyebabkan pemanasan global serta perubahan iklim yang memicu cuaca ekstrem, kenaikan permukaan air laut, dan bencana ekologi.
+
+---
+
+TOPIK: Carbon Capture and Storage (CCS / CCUS)
+Kategori: Lingkungan
+Deskripsi:
+Carbon Capture and Storage (CCS) adalah teknologi penangkapan emisi karbon dioksida (CO2) langsung dari sumber emisi industri besar (seperti PLTU batubara, pabrik semen, atau kilang gas) sebelum gas tersebut lepas ke atmosfer. CO2 yang ditangkap kemudian dimampatkan menjadi cairan, ditransportasikan, lalu disuntikkan secara aman ke formasi geologi bawah tanah yang dalam (seperti bekas reservoir minyak/gas bumi yang sudah habis) untuk disimpan secara permanen.
+CCUS (Carbon Capture, Utilization, and Storage) melangkah lebih jauh dengan memanfaatkan kembali CO2 yang ditangkap untuk berbagai keperluan bernilai ekonomi, misalnya untuk peningkatan produksi minyak bumi (EOR - Enhanced Oil Recovery) atau bahan baku pembuatan bahan kimia sintetis. Indonesia memiliki potensi penyimpanan geologi yang sangat besar di lapangan migas tua dan sedang merancang regulasi untuk menjadi hub CCS regional di Asia Tenggara.
+
+---
+
+TOPIK: ESG (Environmental, Social, and Governance)
+Kategori: Lingkungan
+Deskripsi:
+ESG (Lingkungan, Sosial, dan Tata Kelola) adalah standar atau kerangka kerja operasional perusahaan yang digunakan oleh investor untuk mengevaluasi perilaku perusahaan dan menyaring potensi investasi masa depan.
+1. Environmental (Lingkungan): Mengukur dampak operasional perusahaan terhadap alam, termasuk penggunaan energi, emisi karbon, pengelolaan limbah, dan konservasi air.
+2. Social (Sosial): Mengevaluasi hubungan perusahaan dengan karyawan, pemasok, pelanggan, dan masyarakat lokal tempat perusahaan beroperasi (termasuk keselamatan kerja, hak asasi manusia, dan CSR).
+3. Governance (Tata Kelola): Menilai kepemimpinan perusahaan, gaji eksekutif, audit internal, hak-hak pemegang saham, dan transparansi laporan keuangan.
+Penerapan ESG yang kuat di sektor energi sangat penting untuk mendapatkan pendanaan hijau (green financing) internasional bagi proyek-proyek transisi energi.
+
+---
+
+TOPIK: Carbon Trading (Perdagangan Karbon)
+Kategori: Lingkungan
+Deskripsi:
+Perdagangan Karbon (Carbon Trading) adalah mekanisme pasar yang dirancang untuk mengurangi emisi gas rumah kaca dengan cara memperjualbelikan izin emisi atau kredit karbon.
+Mekanisme ini terbagi menjadi dua skema utama:
+1. Cap-and-Trade (Perdagangan Izin Emisi): Pemerintah menetapkan batas atas (cap) jumlah emisi maksimum yang boleh dihasilkan oleh suatu industri (seperti sektor PLTU). Pembangkit yang emisinya berada di bawah batas dapat menjual sisa kuota izin emisinya kepada pembangkit yang emisinya melebihi batas.
+2. Carbon Offset (Kredit Karbon): Perusahaan membeli kredit karbon yang dihasilkan oleh proyek ramah lingkungan (misalnya proyek reboisasi hutan atau pembangunan PLTA/PLTS) untuk mengimbangi (offset) emisi yang mereka hasilkan.
+Indonesia telah meluncurkan Bursa Karbon Indonesia (IDXCarbon) pada September 2023 yang menandai dimulainya perdagangan karbon secara komersial dan teratur guna membantu pencapaian target NDC (Nationally Determined Contribution) nasional.
+
+---
+
+TOPIK: Glosarium Istilah Energi
+Kategori: Glosarium
+Deskripsi:
+Kumpulan definisi dan istilah teknis penting dalam sektor energi dan kelistrikan:
+1. kWh (Kilowatt-hour): Satuan energi listrik yang dikonsumsi, setara dengan daya 1.000 Watt yang digunakan selama 1 jam. Ini adalah satuan dasar yang digunakan PLN untuk menghitung tagihan listrik rumah tangga.
+2. MW (Megawatt) & GW (Gigawatt): Satuan daya listrik skala besar. 1 MW = 1.000.000 Watt (atau 1.000 kW), sedangkan 1 GW = 1.000 MW = 1.000.000.000 Watt. Digunakan untuk menyatakan kapasitas terpasang suatu pembangkit listrik.
+3. Capacity Factor (Faktor Kapasitas): Rasio antara energi listrik aktual yang dihasilkan oleh pembangkit dalam periode tertentu dibandingkan dengan output maksimum teoritis jika pembangkit beroperasi terus-menerus pada kapasitas penuhnya.
+4. Load Factor (Faktor Beban): Rasio antara konsumsi listrik rata-rata dengan konsumsi puncak dalam rentang waktu tertentu. Menunjukkan efisiensi penggunaan jaringan listrik.
+5. Reserve Margin (Margin Cadangan): Selisih antara total kapasitas pembangkit yang tersedia dengan beban puncak jaringan listrik. Berguna untuk memastikan keandalan pasokan listrik jika terjadi kerusakan pembangkit secara tiba-tiba.
+6. Grid (Jaringan Listrik): Infrastruktur terintegrasi yang terdiri dari transmisi, distribusi, gardu induk, dan pusat kendali beban yang menghubungkan pembangkit listrik dengan konsumen akhir.
+7. Peak Load (Beban Puncak): Kebutuhan listrik tertinggi pada sistem kelistrikan dalam kurun waktu tertentu (di Indonesia biasanya terjadi antara pukul 17.00 - 22.00 saat aktivitas rumah tangga meningkat).
+8. Demand (Permintaan Energi): Kebutuhan atau konsumsi energi listrik oleh pelanggan dalam sistem kelistrikan pada waktu tertentu.
+9. Base Load (Beban Dasar): Tingkat kebutuhan minimum listrik yang harus selalu tersedia secara terus-menerus selama 24 jam. Pembangkit beban dasar biasanya adalah PLTU batubara atau PLTP panas bumi karena memiliki biaya operasional murah dan bisa beroperasi stabil tanpa terpengaruh cuaca.
